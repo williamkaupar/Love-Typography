@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Love Typography Portrait</title>
+<script>
+var errs=[];
+addEventListener('error',function(e){var f=e.filename||(e.target&&e.target.src)||'page';
+ errs.push((e.message||'File could not be loaded')+' — '+f.split('/').pop()+(e.lineno?' line '+e.lineno+', column '+e.colno:''))},true);
+addEventListener('load',function(){var done=window.parts||[],
+ bad=['app1.js','app2.js','app3.js','app4.js'].filter(function(n){return done.indexOf(n)<0});if(window.appReady&&!bad.length)return;
+ var m=document.getElementById('msg');if(m)m.textContent='Startup failed. '+(bad.length?'Missing or incomplete: '+bad.join(', ')+'. ':'')+errs.join(' | ')});
+</script>
+<link rel="stylesheet" href="style.css?v=11">
+</head><body>
+<canvas id="c"></canvas>
+<div id="start"><h1>Love Typography<br>Portrait</h1><p>Your photo, written in words of love.</p>
+<button class="mode" data-a="eyes"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span><b>EYES</b>Your eyes, found automatically</span></button>
+<button class="mode" data-a="full"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="M4 19l6-6 4 4 3-3 4 4"/></svg><span><b>FULL IMAGE</b>The whole photograph</span></button>
+<button class="mode" data-a="video"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></svg><span><b>VIDEO</b>Moving typography art</span></button>
+<p id="msg" role="alert"></p><noscript><p>JavaScript is turned off. Turn it on to use this app.</p></noscript><small style="opacity:.4">Build 11</small></div>
+<div id="cap"></div><canvas id="glow"></canvas><div id="pop" aria-live="polite"></div>
+<div id="vbar" hidden><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Video progress"><span id="time"></span>
+<div><button data-a="play">Play</button><button data-a="restart">Restart</button><button data-a="rec">Export video</button><label><input id="audio" type="checkbox" checked> Audio</label></div></div>
+<div id="bar" hidden><button id="bw" data-a="bw" aria-pressed="true">Black &amp; White: On</button><button data-a="home">Home</button><button data-a="pick">Change</button><button data-a="out">−</button><button data-a="in">+</button><button data-a="full">⛶</button><button data-a="png">Save PNG</button></div>
+<div id="save"><img id="out" alt="Your portrait"><video id="outv" controls playsinline hidden></video><a id="dl" hidden>Download video</a><p>If it didn’t download, press and hold the image to save it.</p><button id="share" data-a="share">Share or save</button><button data-a="close">Close</button></div>
+<input class="pickfile" id="f-eyes" type="file" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp">
+<input class="pickfile" id="f-full" type="file" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp">
+<input class="pickfile" id="f-video" type="file" accept="video/mp4,video/webm,video/*">
+<script src="app1.js?v=11"></script>
+<script src="app2.js?v=11"></script>
+<script src="app3.js?v=11"></script>
+<script src="app4.js?v=11"></script>
+</body></html>
